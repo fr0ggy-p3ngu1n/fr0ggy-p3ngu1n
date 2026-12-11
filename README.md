@@ -1,8 +1,8 @@
-<img src="assets/header.png" alt="Matthew Sullivan, Full-Stack Developer. Embedded systems to full stack, open-source AAC tools for kids. matthewsullivan.dev" width="100%">
+<img src="assets/header.png" alt="Matthew Sullivan, Lead Full Stack Developer. Embedded systems to full stack, open-source AAC tools for kids. matthewsullivan.dev" width="100%">
 
 Gilbert, AZ · [matthewsullivan.dev](https://matthewsullivan.dev)
 
-I started out writing embedded and manufacturing software, and now I build across the full stack: backend, web, mobile, and cloud. In my own time I make **free, open-source tools for kids who communicate differently**.
+I started out writing C for networking hardware, where mistakes don't get forgiven, and I still build software that way. Today I'm a lead full stack developer: I lead a team building backend, web, mobile, and cloud software, and I still write a lot of the code. In my own time I make **free, open-source tools for kids who communicate differently**.
 
 ### What I'm building
 
@@ -38,7 +38,7 @@ I started out writing embedded and manufacturing software, and now I build acros
   <tr>
     <td align="center"><img src="assets/ms-mark.png" width="40" alt=""></td>
     <td>
-      <b><a href="https://github.com/fr0ggy-p3ngu1n/portfolio-monorepo">matthewsullivan.dev</a></b>: my portfolio and a live full-stack demo, plus a hidden game or two.<br>
+      <b><a href="https://github.com/fr0ggy-p3ngu1n/portfolio-monorepo">matthewsullivan.dev</a></b>: my portfolio and a live full-stack demo, with a <a href="https://matthewsullivan.dev/playground">Playground</a> of live demos (C compiled to WebAssembly, images rendered on Cloudflare Workers) and a hidden game or two.<br>
       <sub>React · Hono · Cloudflare Workers · D1 · Tailwind · Framer Motion</sub>
     </td>
   </tr>
