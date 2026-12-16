@@ -1,6 +1,12 @@
 <img src="assets/header.png" alt="Matthew Sullivan, Lead Full Stack Developer. Embedded systems to full stack, open-source AAC tools for kids. matthewsullivan.dev" width="100%">
 
-Gilbert, AZ · [matthewsullivan.dev](https://matthewsullivan.dev)
+<p>
+  <!-- Badges are committed SVGs (scripts/badges.py) so they load even when shields.io doesn't -->
+  <a href="https://matthewsullivan.dev"><img src="docs/badges/website.svg" alt="Website: matthewsullivan.dev"/></a>
+  <a href="https://www.linkedin.com/in/mlsulli"><img src="docs/badges/linkedin.svg" alt="LinkedIn: mlsulli"/></a>
+  <img src="docs/badges/role.svg" alt="Role: Lead Full Stack Developer"/>
+  <img src="docs/badges/location.svg" alt="Location: Gilbert, AZ"/>
+</p>
 
 I started out writing C for networking hardware, where mistakes don't get forgiven, and I still build software that way. Today I'm a lead full stack developer: I lead a team building backend, web, mobile, and cloud software, and I still write a lot of the code. In my own time I make **free, open-source tools for kids who communicate differently**.
 
